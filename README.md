@@ -6,12 +6,26 @@
 
 Phát triển bởi **Nhung Nói Tiếng Trung** — 100% Miễn phí · Không quảng cáo · Chạy 100% Offline
 
-[[https://img.shields.io/badge/T%E1%BA%A3i_DoFyn-v1.1_(Windows_10/11]-0EA5E9?style=for-the-badge)](https://github.com/nhungnoitiengtrung/dofyn/releases/tag/V1.1)
-[[https://img.shields.io/badge/DoFyn_Web-G%C3%B5_tr%E1%BB%B1c_tuy%E1%BA%BFn_(Win_7_%2F_Mac_%2F_%C4%90T]-14B8A6?style=for-the-badge)](https://nhungnoitiengtrung.github.io/dofyn/)
+<p>
+  <a href="https://github.com/nhungnoitiengtrung/dofyn/releases/tag/V1.1">
+    <img src="https://img.shields.io/badge/Tai_DoFyn-v1.1_Windows_10_11-0EA5E9?style=for-the-badge" alt="Tải DoFyn v1.1" />
+  </a>
+  <a href="https://nhungnoitiengtrung.github.io/dofyn/">
+    <img src="https://img.shields.io/badge/DoFyn_Web-Go_truc_tuyen-14B8A6?style=for-the-badge" alt="DoFyn Web" />
+  </a>
+</p>
 
-[[https://img.shields.io/badge/TikTok-@nhungnoitiengtrung-0F172A?style=flat-square&logo=tiktok&logoColor=white]](https://www.tiktok.com/@Nhungnoitiengtrung)
-[[https://img.shields.io/badge/Facebook-@nhungnoitiengtrung-1877F2?style=flat-square&logo=facebook&logoColor=white]](https://www.facebook.com/Nhungnoitiengtrung)
-[[https://img.shields.io/badge/Gmail-nhungnoitiengtrung%40gmail.com-E11D48?style=flat-square&logo=gmail&logoColor=white]](mailto:nhungnoitiengtrung@gmail.com)
+<p>
+  <a href="https://www.tiktok.com/@Nhungnoitiengtrung">
+    <img src="https://img.shields.io/badge/TikTok-@nhungnoitiengtrung-0F172A?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok" />
+  </a>
+  <a href="https://www.facebook.com/Nhungnoitiengtrung">
+    <img src="https://img.shields.io/badge/Facebook-@nhungnoitiengtrung-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="mailto:nhungnoitiengtrung@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-nhungnoitiengtrung%40gmail.com-E11D48?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
 
 </div>
 
